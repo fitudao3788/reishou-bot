@@ -1,0 +1,5 @@
+services:
+  reishou_bot:
+    build: .
+    container_name: reishou_bot
+    restart: unless-stopped
